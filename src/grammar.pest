@@ -3,8 +3,9 @@ WHITESPACE = _{ " " | "\t" | "\r" | "\n" }
 
 // Lexer: Definición de tokens básicos
 num   = @{ ASCII_DIGIT+ }
-operation =  { "+" | "-" | "*" | "/" }
+op_add  =  { "+" | "-" }
+op_mul  =  { "*" | "/" }
 
 // Parser: Estructura de la expresión
-expr = { term ~ (operation ~ term)* }
+expr = { term ~ ((op_add | op_mul) ~ term)* }
 term = _{ num | "(" ~ expr ~ ")" }
