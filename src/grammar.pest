@@ -1,9 +1,10 @@
-// Regla implícita para ignorar espacios en blanco entre tokens
+// Silent rules start with an underscore and do not create token pairs during parsing, nor are they error-reported
 WHITESPACE = _{ " " | "\t" | "\r" | "\n" }
 
 // Lexer: Definición de tokens básicos
-numero   = @{ ASCII_DIGIT+ }
-operador =  { "+" }
+num   = @{ ASCII_DIGIT+ }
+operation =  { "+" | "-" | "*" | "/" }
 
 // Parser: Estructura de la expresión
-expresion = { numero ~ operador ~ numero }
+expr = { term ~ (operation ~ term)* }
+term = _{ num | "(" ~ expr ~ ")" }
