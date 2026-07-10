@@ -1,0 +1,13 @@
+# Contiene los binarios compilados, artefactos y dependencias descargadas
+/target/
+
+# Archivos de respaldo temporales generados por Cargo al editar dependencias
+Cargo.lock
+
+# (Opcional) Si usas herramientas de cobertura de código como tarpaulin
+*.gcno
+*.gcda
+cargo-tarpaulin.json
+
+# (Opcional) Archivos de configuración locales de tu editor o IDE
+.cargo/config.toml

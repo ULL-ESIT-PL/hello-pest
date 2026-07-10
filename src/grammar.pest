@@ -1,0 +1,9 @@
+// Regla implícita para ignorar espacios en blanco entre tokens
+WHITESPACE = _{ " " | "\t" | "\r" | "\n" }
+
+// Lexer: Definición de tokens básicos
+numero   = @{ ASCII_DIGIT+ }
+operador =  { "+" }
+
+// Parser: Estructura de la expresión
+expresion = { numero ~ operador ~ numero }
