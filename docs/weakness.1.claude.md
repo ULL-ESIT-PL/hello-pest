@@ -1,4 +1,4 @@
-# Debilidades y errores en `hello-pest`
+# Debilidades y errores en `hello-pest` para el commit 9b8d76d
 
 Revisión de [`src/main.rs`](../main.rs) y [`src/grammar.pest`](../grammar.pest).
 Todos los casos siguientes se han comprobado ejecutando el binario, no son solo lectura de código.
